@@ -1,0 +1,11 @@
+nome_inserido= input("Digite seu nome:")
+telefone_inserido= int(input("Digite seu telefone:"))
+email_inserido= input("Digite seu email:")
+
+dicionario={
+    "Nome":nome_inserido,
+    "Telefone":telefone_inserido,
+    "Email": email_inserido
+}
+
+print(dicionario)
